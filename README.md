@@ -47,7 +47,7 @@ Please include:
 ## Links
 
 - [Terms of Use](https://github.com/dyuta6/sora-2-terms-of-use/blob/main/README.md)
-- Privacy Policy: *(add your privacy policy link here)*
+- - [Privacy Policy](https://github.com/dyuta6/Sora-2-by-AI-Video-Editor/blob/main/README.md)
 
 ---
 
